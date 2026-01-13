@@ -1,0 +1,23 @@
+:root {
+  --primary-blue: #2563EB;
+  --dark-blue: #1E293B;
+  --light-gray: #F1F5F9;
+  --white: #FFFFFF;
+  --error-red: #DC2626;
+  --warning-yellow: #F59E0B;
+  --info-blue: #3B82F6;
+  --success-green: #16A34A;
+  --text-primary: #0F172A;
+  --text-secondary: #64748B;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background-color: var(--light-gray);
+  color: var(--text-primary);
+}
+
+button {
+  cursor: pointer;
+}
